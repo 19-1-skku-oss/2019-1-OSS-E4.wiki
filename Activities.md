@@ -1,15 +1,14 @@
 # Record of Our Activities
 
-### May 21 (Tue)
+### Personal Activities
 #### `Son-GyeongSik`
-1. hi
-2. hello
+1. static page
+
 #### `CheFly1116`
-1. test
-2. hahah
+1. data structure
+
 #### `kimjy0126`
-1. as
-2. df
+1. misc
+
 #### `uunngg`
-1. haha
-2. wa!
+1. sorting
