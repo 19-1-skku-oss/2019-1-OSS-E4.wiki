@@ -2,13 +2,45 @@
 
 ### Personal Activities
 #### `Son-GyeongSik`
-1. static page
+Student# : 2018311942
+E-mail : apple06521@gmail.com
+
+##### Activities
+1. Project Managing
+2. Algorithm Adding
+3. Static-Page Managing
+4. Project Euler
+
 
 #### `CheFly1116`
-1. data structure
+Student# : 2018311657
+E-mail : sam4363@naver.com
+##### Activities
+1. Algorithm Adding
+2. Repository Managing
+3. Data-Structure
+4. Project Euler
+
+
 
 #### `kimjy0126`
-1. misc
+Student# : 2018311112
+E-mail : kimjy0126@skku.edu
+
+##### Activities
+1. Algorithm Adding
+2. Wiki Managing
+3. Sorting Algorithm
+
+
 
 #### `uunngg`
-1. sorting
+Student# : 2018312375
+E-mail : gusdnd647@naver.com
+
+##### Activities
+1. MD File Managing
+2. Wiki Managing
+3. Algorithm  Adding
+4. Sorting/Searching Algorithm
+
