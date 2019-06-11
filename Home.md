@@ -37,3 +37,7 @@ First, What is Algorithm?
 
 1. Output is non-falling (an order in which each element is not smaller than the previous element in the whole sequence).
 2. Output is the sequence created by rearranging inputs.
+
+
+----
+created by 손경식 김종윤 이준석 정현웅
