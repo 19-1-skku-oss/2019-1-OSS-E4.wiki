@@ -24,7 +24,7 @@ E-mail : sam4363@naver.com
 
 
 #### `kimjy0126`
-Student# : 2018311112
+Student# : 2018311112<br>
 E-mail : kimjy0126@skku.edu
 
 ##### Activities
