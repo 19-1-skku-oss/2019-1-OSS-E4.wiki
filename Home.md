@@ -4,8 +4,6 @@ Welcome to the 2019-1-OSS-E4 wiki!
 We establishment C Algorithm Library.
 First, What is Algorithm?
 <br>
-----
-<br>
 
 # Algorithm
  An algorithm is a detailed series of instructions for carrying out an operation or solving a problem. In a non-technical approach, we use algorithms in everyday tasks, such as a recipe to bake a cake or a do-it-yourself handbook.
