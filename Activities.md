@@ -2,7 +2,7 @@
 
 ### Personal Activities
 #### `Son-GyeongSik`
-Student# : 2018311942
+Student# : 2018311942<br>
 E-mail : apple06521@gmail.com
 
 ##### Activities
@@ -13,7 +13,7 @@ E-mail : apple06521@gmail.com
 
 
 #### `CheFly1116`
-Student# : 2018311657
+Student# : 2018311657<br>
 E-mail : sam4363@naver.com
 ##### Activities
 1. Algorithm Adding
@@ -35,7 +35,7 @@ E-mail : kimjy0126@skku.edu
 
 
 #### `uunngg`
-Student# : 2018312375
+Student# : 2018312375<br>
 E-mail : gusdnd647@naver.com
 
 ##### Activities
